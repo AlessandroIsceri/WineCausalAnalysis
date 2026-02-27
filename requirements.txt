@@ -1,0 +1,7 @@
+dowhy[gcm]
+pydot
+networkx
+pandas
+numpy
+matplotlib
+scipy
